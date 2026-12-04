@@ -25,3 +25,9 @@ Ya aprendí a:
 ## Mi siguiente objetivo
 
 Aprender a trabajar con ramas y colaborar en proyectos.
+
+## Nueva funcionalidad
+
+Estoy trabajando en mi primera rama de Git.
+
+Nombre de la rama: feature-perfil
